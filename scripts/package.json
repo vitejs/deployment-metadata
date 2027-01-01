@@ -3,6 +3,6 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "@vitejs/release-scripts": "^1.10.0"
+    "@vitejs/release-scripts": "^1.11.0"
   }
 }
